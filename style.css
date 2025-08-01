@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.section{
+    display: flex;
+}
+img{
+    width: 8%;
+
+}
+.sub{
+    background-color: black;
+}
+h2{
+    color: white;
+    font-size: 20px;
+}
+.nav{
+    text-align: center;
+    margin-top: 8px;
+}
+a{
+    list-style-type: none;
+    text-decoration: none;
+}
